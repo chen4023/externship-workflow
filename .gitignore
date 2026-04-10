@@ -33,3 +33,5 @@ settings.local.json
 playwright-report/
 test-results/
 superpowers/
+# Claude settings
+.claude/settings.local.json
